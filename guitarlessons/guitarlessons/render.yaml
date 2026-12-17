@@ -1,0 +1,9 @@
+services:
+  - type: web
+    runtime: docker
+    name: guitarlessons
+    region: oregon
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
